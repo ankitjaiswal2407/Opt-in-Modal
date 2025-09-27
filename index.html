@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Phone Number Opt-In Modal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Modal Overlay -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      
+      <!-- Close Button -->
+      <button class="close-btn" id="closeModal">&times;</button>
+
+      <h2>Stay in the loop!</h2>
+      <p>Enter your number to receive updates and exclusive offers.</p>
+
+      <form id="optInForm" novalidate>
+        
+        <!-- Phone Number Input with Flag and +91 -->
+        <div class="phone-input-wrapper">
+          <span class="phone-prefix">🇮🇳 +91</span>
+          <input
+            type="tel"
+            id="phoneInput"
+            placeholder="Enter 10-digit number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+          />
+        </div>
+
+        <!-- Checkbox with red asterisk -->
+        <label class="checkbox-group">
+          <input type="checkbox" id="optInCheckbox" required />
+          <span>Yes, send me updates and special offers via SMS <span class="required-star">*</span></span>
+        </label>
+
+        <!-- Privacy Note -->
+        <div class="privacy-disclaimer">
+          Your number will only be used for updates and offers. See our privacy policy.
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+      </form>
+
+      <!-- Toast -->
+      <div class="toast" id="toast">
+        Thank you! You’re now signed up for updates and offers.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
